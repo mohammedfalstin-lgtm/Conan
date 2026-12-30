@@ -1,0 +1,6 @@
+{
+  "name": "المحقق محمد",
+  "description": "تطبيق أندرويد تعليمي تفاعلي باللغة العربية للبطل محمد حمدان (الصف الثاني الابتدائي) بأجواء المحقق الغامضة وألغاز الرياضيات وجدول الضرب والذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
